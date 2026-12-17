@@ -23,6 +23,8 @@
 
 | Proje | Tarih | Teknolojiler | Açıklama |
 | :--- | :---: | :--- | :--- |
+| **[🧩 Notchy](https://github.com/keminbtepe/notchy-showcase)** | 2026&#8209;12&#8209;17 | Unity · C# · iOS · Android | 4 oda ve 24 mimari kesim bölümünden oluşan, çevrimdışı çalışan dokunsal 2D mobil karo kesme ve ev yenileme bulmaca oyunu. |
+| **[📱 Gündem](https://github.com/keminbtepe/gundem)** | 2026&#8209;12&#8209;14 | Cloudflare Workers · Durable Objects · JavaScript · HTML | Tuşlu telefonlar için JavaScript'siz, giriş kodlu ultra hafif web portalı; haber, hava, futbol, mesajlaşma ve çok oyunculu mini oyunlar. |
 | **[🧾 NalburPOS](https://github.com/keminbtepe/nalburpos-tanitim)** | 2026&#8209;11&#8209;23 | React · TypeScript · Tailwind CSS · Node.js | Nalbur ve yapı marketler için dokunmatik kasa, stok ve veresiye sistemi; barkod ve fiş yazıcı destekli, internetsiz çalışır. |
 | **[🧹 DiskLens](https://github.com/keminbtepe/DiskLens)** | 2026&#8209;10&#8209;30 | PowerShell · WPF | Büyük dosyaları tespit edip disk alanı kazandıran Windows disk analiz aracı. |
 | **[📚 KPSS ODAK](https://github.com/keminbtepe/KPSS-ODAK)** | 2026&#8209;10&#8209;14 | React Native · .NET 9 · SQL Server | App Store ve Google Play'de yayında olan sınav hazırlık platformu ve web yönetim paneli. |
@@ -30,9 +32,6 @@
 | **[🏦 Kredi Risk Skorlama Sistemi](https://github.com/keminbtepe/Credit-Risk-Score)** | 2026&#8209;04&#8209;18 | SQL Server · Python · XGBoost | SQL Server ETL ve makine öğrenmesiyle kredi temerrüt tahmini, %91 doğruluk. |
 | **[🏢 Site Yönetim Sistemi](https://github.com/keminbtepe/HousingEstateManagement)** | 2026&#8209;03&#8209;17 | .NET 9 Web API · React 19 · TypeScript | Aidat ve finans süreçlerini zamanlanmış görevlerle otomatikleştiren site yönetimi. |
 | **[📊 Dijital İstifçilik Analizi](https://github.com/keminbtepe/Digital-Hoarding-Analysis)** | 2026&#8209;02&#8209;14 | SPSS · G*Power | Korelasyon, regresyon ve faktör analiziyle istatistiksel modelleme. |
-| **[🐍 PyCharmN](https://github.com/keminbtepe/PyCharmN)** | 2025&#8209;10&#8209;12 | Python | Python programlama çalışmaları. |
-| **[🗄️ T-SQL Pratik Egzersizler](https://github.com/keminbtepe/T-SQL-Practice-Exercises)** | 2025&#8209;09&#8209;22 | T-SQL | JOIN, fonksiyon, stored procedure, trigger ve transaction örnekleri. |
-| **[📓 Python Çalışma Kodları](https://github.com/keminbtepe/Python-Working-Code)** | 2025&#8209;09&#8209;10 | Python · Jupyter | Veri analizi, algoritma ve istatistik çalışmaları. |
 | **[🛒 ORAGE: E-Ticaret ve Analiz](https://github.com/keminbtepe/e-Orage-Commerce-Website)** | 2024&#8209;12&#8209;12 | ASP.NET Core MVC · EF Core | Yönetim paneli ve satış analizi içeren katmanlı mimaride e-ticaret sistemi. |
 | **[🪙 Bilcoin Bilmece Otomasyonu](https://github.com/keminbtepe/Bilcoin-Bilmece-Otomasyonu)** | 2020&#8209;02&#8209;14 | C# · SQL Server | Skor ve seviye takipli kelime tahmin oyunu. |
 | **[🚌 Otobüs Bilet Otomasyonu](https://github.com/keminbtepe/Otobus-Bilet-Otomasyonu)** | 2019&#8209;05&#8209;15 | C# · SQL Server | Sefer yönetimi, koltuk seçimi ve bilet satış otomasyonu. |
@@ -63,6 +62,8 @@ KPSS adayları, eğitmenler ve yöneticiler için mobil ve web istemcili sınav 
 
 | Project | Date | Stack | Description |
 | :--- | :---: | :--- | :--- |
+| **[🧩 Notchy](https://github.com/keminbtepe/notchy-showcase)** | 2026&#8209;12&#8209;17 | Unity · C# · iOS · Android | Offline tactile 2D mobile tile-cutting and home renovation puzzle game with 4 rooms and 24 architectural levels. |
+| **[📱 Gündem](https://github.com/keminbtepe/gundem)** | 2026&#8209;12&#8209;14 | Cloudflare Workers · Durable Objects · JavaScript · HTML | Ultra-lightweight, JS-free passcode-gated web portal for feature phones with news, weather, football, messaging and multiplayer mini-games. |
 | **[🧾 NalburPOS](https://github.com/keminbtepe/nalburpos-tanitim)** | 2026&#8209;11&#8209;23 | React · TypeScript · Tailwind CSS · Node.js | Offline-capable touchscreen POS for hardware stores with stock, customer credit, barcode and receipt printer support. |
 | **[🧹 DiskLens](https://github.com/keminbtepe/DiskLens)** | 2026&#8209;10&#8209;30 | PowerShell · WPF | Windows disk-usage analyzer that identifies large files and reclaims space. |
 | **[📚 KPSS ODAK](https://github.com/keminbtepe/KPSS-ODAK)** | 2026&#8209;10&#8209;14 | React Native · .NET 9 · SQL Server | Exam-prep platform live on App Store & Google Play, with a web admin panel. |
@@ -70,9 +71,6 @@ KPSS adayları, eğitmenler ve yöneticiler için mobil ve web istemcili sınav 
 | **[🏦 Credit Risk Scoring System](https://github.com/keminbtepe/Credit-Risk-Score)** | 2026&#8209;04&#8209;18 | SQL Server · Python · XGBoost | End-to-end ETL and ML loan-default prediction with 91% accuracy. |
 | **[🏢 Housing Estate Management](https://github.com/keminbtepe/HousingEstateManagement)** | 2026&#8209;03&#8209;17 | .NET 9 Web API · React 19 · TypeScript | Estate management with scheduled jobs for dues and finance. |
 | **[📊 Digital Hoarding Analysis](https://github.com/keminbtepe/Digital-Hoarding-Analysis)** | 2026&#8209;02&#8209;14 | SPSS · G*Power | Statistical modeling with correlation, regression and factor analysis. |
-| **[🐍 PyCharmN](https://github.com/keminbtepe/PyCharmN)** | 2025&#8209;10&#8209;12 | Python | Python programming exercises. |
-| **[🗄️ T-SQL Practice Exercises](https://github.com/keminbtepe/T-SQL-Practice-Exercises)** | 2025&#8209;09&#8209;22 | T-SQL | Joins, functions, stored procedures, triggers and transactions. |
-| **[📓 Python Working Code](https://github.com/keminbtepe/Python-Working-Code)** | 2025&#8209;09&#8209;10 | Python · Jupyter | Data analysis, algorithms and statistics scripts. |
 | **[🛒 ORAGE: E-Commerce & Analysis](https://github.com/keminbtepe/e-Orage-Commerce-Website)** | 2024&#8209;12&#8209;12 | ASP.NET Core MVC · EF Core | N-tier e-commerce system with admin panel and sales analytics. |
 | **[🪙 Bilcoin Riddle Automation](https://github.com/keminbtepe/Bilcoin-Bilmece-Otomasyonu)** | 2020&#8209;02&#8209;14 | C# · SQL Server | Word-guessing game with score and level tracking. |
 | **[🚌 Bus Ticket Automation](https://github.com/keminbtepe/Otobus-Bilet-Otomasyonu)** | 2019&#8209;05&#8209;15 | C# · SQL Server | Trip management, seat selection and ticketing. |
@@ -152,7 +150,7 @@ A mobile and web exam-prep platform for KPSS candidates, instructors and adminis
 <td><img src="https://skillicons.dev/icons?i=sklearn,tensorflow&theme=dark" alt="ml" /><br/>
 <img src="https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=14B8A6" alt="Pandas" />
 <img src="https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=14B8A6" alt="NumPy" />
-<img src="https://img.shields.io/badge/XGBoost-0F172A?style=flat-square" alt="XGBoost" />
+<img src="https://img.shields.io/badge/XGBoost-0F172A?style=flat-square&logo=xgboost&logoColor=14B8A6" alt="XGBoost" />
 <img src="https://img.shields.io/badge/Statsmodels-0F172A?style=flat-square" alt="Statsmodels" />
 <img src="https://img.shields.io/badge/Plotly-0F172A?style=flat-square&logo=plotly&logoColor=14B8A6" alt="Plotly" />
 <img src="https://img.shields.io/badge/Matplotlib%20%2F%20Seaborn-0F172A?style=flat-square" alt="Matplotlib / Seaborn" />
