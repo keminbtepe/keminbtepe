@@ -24,7 +24,7 @@
 | Proje | Tarih | Teknolojiler | Açıklama |
 | :--- | :---: | :--- | :--- |
 | **[🔧 Oto Servis Sitesi ve Yönetim Paneli](https://kursatbesiktepe.com.tr/projeler/oto-servis-sitesi-ve-yonetim-paneli)** | 2026&#8209;12&#8209;28 | React · TypeScript · Cloudflare Workers · D1 | Oto servisleri için iş takibi, teklif ve servis formları, tahsilat yönetimi ve bakım hatırlatmaları sunan web sitesi ve yönetim paneli. |
-| **[❄️ Klima ve Kombi Servis Sitesi](https://github.com/keminbtepe/klima-kombi-servis-showcase)** | 2026&#8209;12&#8209;23 | HTML · CSS · JavaScript | Arıza koduna göre hazır WhatsApp mesajı oluşturan ve ilçeye göre içerik gösteren teknik servis demo sitesi. |
+| **[❄️ Klima ve Kombi Servis Sitesi](https://github.com/keminbtepe/klima-kombi-servis-showcase)** | 2026&#8209;12&#8209;23 | HTML · CSS · JavaScript | Arıza koduna göre hazır WhatsApp mesajı oluşturan ve ilçeye göre içerik gösteren teknik servis sitesi. |
 | **[🧩 Notchy](https://github.com/keminbtepe/notchy-showcase)** | 2026&#8209;12&#8209;17 | Unity · C# · iOS · Android | 4 oda ve 24 mimari kesim bölümünden oluşan, çevrimdışı çalışan dokunsal 2D mobil karo kesme ve ev yenileme bulmaca oyunu. |
 | **[📱 Gündem](https://github.com/keminbtepe/gundem)** | 2026&#8209;12&#8209;14 | Cloudflare Workers · Durable Objects · JavaScript · HTML | Tuşlu telefonlar için JavaScript'siz, giriş kodlu ultra hafif web portalı; haber, hava, futbol, mesajlaşma ve çok oyunculu mini oyunlar. |
 | **[🧾 NalburPOS](https://github.com/keminbtepe/nalburpos-tanitim)** | 2026&#8209;11&#8209;23 | React · TypeScript · Tailwind CSS · Node.js | Nalbur ve yapı marketler için dokunmatik kasa, stok ve veresiye sistemi; barkod ve fiş yazıcı destekli, internetsiz çalışır. |
@@ -66,7 +66,7 @@ KPSS adayları, eğitmenler ve yöneticiler için mobil ve web istemcili sınav 
 | Project | Date | Stack | Description |
 | :--- | :---: | :--- | :--- |
 | **[🔧 Auto Service Website and Admin Panel](https://kursatbesiktepe.com.tr/projeler/oto-servis-sitesi-ve-yonetim-paneli)** | 2026&#8209;12&#8209;28 | React · TypeScript · Cloudflare Workers · D1 | Website and admin panel for auto repair shops with job tracking, quotes, service forms, payment tracking and maintenance reminders. |
-| **[❄️ HVAC and Boiler Service Website](https://github.com/keminbtepe/klima-kombi-servis-showcase)** | 2026&#8209;12&#8209;23 | HTML · CSS · JavaScript | Repair service demo that prepares WhatsApp messages from fault codes and shows content by district. |
+| **[❄️ HVAC and Boiler Service Website](https://github.com/keminbtepe/klima-kombi-servis-showcase)** | 2026&#8209;12&#8209;23 | HTML · CSS · JavaScript | Repair service that prepares WhatsApp messages from fault codes and shows content by district. |
 | **[🧩 Notchy](https://github.com/keminbtepe/notchy-showcase)** | 2026&#8209;12&#8209;17 | Unity · C# · iOS · Android | Offline tactile 2D mobile tile-cutting and home renovation puzzle game with 4 rooms and 24 architectural levels. |
 | **[📱 Gündem](https://github.com/keminbtepe/gundem)** | 2026&#8209;12&#8209;14 | Cloudflare Workers · Durable Objects · JavaScript · HTML | Ultra-lightweight, JS-free passcode-gated web portal for feature phones with news, weather, football, messaging and multiplayer mini-games. |
 | **[🧾 NalburPOS](https://github.com/keminbtepe/nalburpos-tanitim)** | 2026&#8209;11&#8209;23 | React · TypeScript · Tailwind CSS · Node.js | Offline-capable touchscreen POS for hardware stores with stock, customer credit, barcode and receipt printer support. |
